@@ -1,0 +1,14 @@
+.card-image {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.product-name {
+    font-size: medium;
+    font-family: sans-serif;
+    font-weight: 600;
+    padding: 2px 0px 1px 62px;
+}

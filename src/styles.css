@@ -12,3 +12,46 @@
     color: aliceblue;
     font-size: medium;
 }
+
+.card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 16px;
+    background: #fff;
+    margin: 16px 0;
+}
+
+.clickable-card {
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+.clickable-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  border-color: cadetblue;
+  border-width: 3px;
+}
+
+.ml-1 {
+    margin-left: 10px;
+}
+
+.ml-2 {
+    margin-left: 20px;
+}
+
+.ml-3 {
+    margin-left: 30px;
+}
+
+.ml-4 {
+    margin-left: 40px;
+}
+
+.ml-5 {
+    margin-left: 50px;
+}
+
+.mt-1 {
+    margin-top: 10px;
+}

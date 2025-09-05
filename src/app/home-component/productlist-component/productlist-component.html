@@ -1,0 +1,8 @@
+<div class="ag-flex">
+    <div *ngFor="let data of productList">
+        <div class="card clickable-card ml-2" (click)="buttonClicked()">
+            <img src="{{data.productImagePath}}" alt="{{data.productName}}" class="card-image">
+            <span class="mt-1 product-name">{{data.productName}}</span>
+        </div>
+    </div>
+</div>
