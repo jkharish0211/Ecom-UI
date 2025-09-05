@@ -1,0 +1,17 @@
+.nav-bar {
+    margin-top: 30px;
+    width: 40%
+    /* margin-right: 30rem; */
+}
+
+.logo{
+    width: 100%;
+}
+
+.content{
+    justify-content: space-between;
+}
+
+.menu-space{
+    margin-left: 10px;
+}

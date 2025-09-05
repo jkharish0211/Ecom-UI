@@ -1,1 +1,14 @@
 /* You can add global styles to this file, and also import other style files */
+.ag-flex {
+    display: flex;
+}
+
+.nav-button {
+    height: 40px;
+    background-color: dodgerblue;
+    width: 20%;
+    border-radius: 5px;
+    border: aliceblue;
+    color: aliceblue;
+    font-size: medium;
+}
